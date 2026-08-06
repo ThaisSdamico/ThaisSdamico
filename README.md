@@ -4,7 +4,8 @@ Sou estudante do técnico de Desenvolvimento de sistemas do SENAI, tenho interes
 
 Tenho conhecimento inicial em:
 
--⚙️**Python**
-
+-⚙️**Python**- Fundamentos1 no SENAI
+-🖥️**Transformação Digital**- Albert Einstein
+-🔋**Sistemas operacionais**
 [Linkedin](https://www.linkedin.com/in/thais-damico-a4b96639b?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
